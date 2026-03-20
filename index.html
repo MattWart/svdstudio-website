@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SVD Studio — Professioneller SVD-Browser und Bitfield-Visualizer für ARM Cortex-M Embedded-Entwickler." />
+  <title>SVD Studio — Embedded Developer Tool</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ─────────────────────────────────────────────── -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <span class="logo">SVD <span class="accent">Studio</span></span>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#pricing">Preise</a>
+        <a href="#about">Über mich</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ── Hero ───────────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="container">
+      <div class="badge">Für ARM Cortex-M Entwickler</div>
+      <h1>SVD-Dateien endlich<br><span class="accent">sichtbar machen</span></h1>
+      <p class="hero-sub">
+        SVD Studio öffnet SVD-Dateien aller gängigen Mikrocontroller,
+        visualisiert Register und Bitfelder grafisch und hilft dir,
+        schneller zu verstehen was in deiner Hardware passiert.
+      </p>
+      <div class="hero-buttons">
+        <a href="https://github.com/MattWart/svdstudio/releases/latest" class="btn btn-primary">
+          Kostenlos herunterladen
+        </a>
+        <a href="#pricing" class="btn btn-outline">Pro Version ansehen</a>
+      </div>
+      <p class="hero-hint">Windows · macOS · Linux &nbsp;|&nbsp; Keine Installation nötig</p>
+    </div>
+  </section>
+
+  <!-- ── Screenshot ─────────────────────────────────────────────── -->
+  <section class="screenshot-section">
+    <div class="container">
+      <div class="screen-frame">
+        <div class="screen-bar">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="screen-title">SVD Studio — STM32F407.svd</span>
+        </div>
+        <div class="screen-body">
+          <div class="screen-sidebar">
+            <div class="tree-item active">▶ RCC</div>
+            <div class="tree-item">▶ GPIO</div>
+            <div class="tree-item">▶ TIM1</div>
+            <div class="tree-item">▶ USART1</div>
+            <div class="tree-item">▶ SPI1</div>
+            <div class="tree-item muted">▶ DMA1</div>
+            <div class="tree-item muted">▶ ADC1</div>
+          </div>
+          <div class="screen-main">
+            <div class="reg-title">RCC_CR &nbsp;<span class="reg-addr">0x40023800</span></div>
+            <div class="bitfield-row">
+              <div class="bit rw" style="flex:2">PLLRDY<br><span>RO</span></div>
+              <div class="bit rw" style="flex:2">PLLON<br><span>RW</span></div>
+              <div class="bit res" style="flex:4">—</div>
+              <div class="bit ro" style="flex:2">HSERDY<br><span>RO</span></div>
+              <div class="bit rw" style="flex:2">HSEON<br><span>RW</span></div>
+              <div class="bit res" style="flex:4">—</div>
+              <div class="bit rw" style="flex:2">HSIRDY<br><span>RO</span></div>
+              <div class="bit rw" style="flex:2">HSION<br><span>RW</span></div>
+            </div>
+            <div class="bit-numbers">
+              <span>31</span><span>30</span><span>25</span><span>17</span>
+              <span>16</span><span>8</span><span>1</span><span>0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Features ───────────────────────────────────────────────── -->
+  <section class="features" id="features">
+    <div class="container">
+      <h2>Was SVD Studio kann</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">⬛</div>
+          <h3>SVD Browser</h3>
+          <p>Alle Peripherals, Register und Bitfelder in einem übersichtlichen Baum. Volltextsuche über das gesamte SVD-File.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">▦</div>
+          <h3>Bitfield Visualizer</h3>
+          <p>32-Bit-Register grafisch dargestellt. Farbcodiert nach Zugriffstyp (RW, RO, WO). Kein Zählen von Bit-Positionen mehr.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✓</div>
+          <h3>SVD Validator</h3>
+          <p>Prüft SVD-Dateien auf strukturelle Fehler und Inkonsistenzen. Ideal vor der Verwendung in Projekten.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⇄</div>
+          <h3>SVD Diff <span class="pro-tag">Pro</span></h3>
+          <p>Vergleicht zwei SVD-Versionen und zeigt geänderte Register und Bitfelder übersichtlich an.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">{}</div>
+          <h3>C-Header Export <span class="pro-tag">Pro</span></h3>
+          <p>Generiert CMSIS-konforme C-Header direkt aus dem SVD-File — für einzelne Register, Peripherals oder das gesamte Device.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📄</div>
+          <h3>PDF + SVD Viewer <span class="pro-tag">Pro</span></h3>
+          <p>Reference Manual und SVD-Browser nebeneinander. Springe direkt vom Register zur Datenblatt-Seite.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Pricing ────────────────────────────────────────────────── -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <h2>Free &amp; Pro</h2>
+      <p class="section-sub">Die Free-Version ist dauerhaft kostenlos — keine Testphase, kein Ablaufdatum.</p>
+      <div class="pricing-grid">
+
+        <div class="price-card">
+          <div class="price-header">
+            <h3>Free</h3>
+            <div class="price">0 €</div>
+          </div>
+          <ul>
+            <li>✓ SVD Browser (alle Peripherals)</li>
+            <li>✓ Bitfield Visualizer</li>
+            <li>✓ SVD Validator</li>
+            <li>✓ Windows · macOS · Linux</li>
+            <li class="muted">— SVD Diff</li>
+            <li class="muted">— C-Header Export</li>
+            <li class="muted">— PDF + SVD Viewer</li>
+            <li class="muted">— AI Register Assistant</li>
+          </ul>
+          <a href="https://github.com/MattWart/svdstudio/releases/latest" class="btn btn-outline full">
+            Herunterladen
+          </a>
+        </div>
+
+        <div class="price-card featured">
+          <div class="price-badge">Empfohlen</div>
+          <div class="price-header">
+            <h3>Pro</h3>
+            <div class="price">29 € <span>einmalig</span></div>
+          </div>
+          <ul>
+            <li>✓ Alles aus Free</li>
+            <li>✓ SVD Diff</li>
+            <li>✓ C-Header Export (CMSIS)</li>
+            <li>✓ PDF + SVD Sync Viewer</li>
+            <li>✓ AI Register Assistant</li>
+            <li>✓ Lizenz für 1 Gerät</li>
+            <li>✓ Alle zukünftigen Updates</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary full">
+            Demnächst verfügbar
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── About ──────────────────────────────────────────────────── -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="about-text">
+        <h2>Hinter dem Tool</h2>
+        <p>
+          Ich bin Matthias Wartenberg — Embedded-Entwickler mit Fokus auf
+          ARM Cortex-M, Treiber-Entwicklung und Firmware-Architektur.
+        </p>
+        <p>
+          SVD Studio entstand aus dem eigenen Bedarf: SVD-Dateien sind
+          wertvoll, aber ohne gutes Werkzeug mühsam zu lesen. Dieses Tool
+          löst genau das — direkt, ohne Overhead.
+        </p>
+        <p>
+          Neben SVD Studio biete ich Freelancer-Dienstleistungen im
+          Embedded-Bereich an: Treiberentwicklung, BSP-Integration,
+          Code-Reviews und Tool-Entwicklung für Embedded-Teams.
+        </p>
+        <a href="#contact" class="btn btn-outline">Kontakt aufnehmen</a>
+      </div>
+      <div class="about-skills">
+        <div class="skill-tag">ARM Cortex-M</div>
+        <div class="skill-tag">C / C++</div>
+        <div class="skill-tag">Python</div>
+        <div class="skill-tag">CMSIS</div>
+        <div class="skill-tag">FreeRTOS</div>
+        <div class="skill-tag">STM32</div>
+        <div class="skill-tag">CAN / LIN</div>
+        <div class="skill-tag">PySide6</div>
+        <div class="skill-tag">Firmware-Architektur</div>
+        <div class="skill-tag">Tool-Entwicklung</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact ────────────────────────────────────────────────── -->
+  <section class="contact" id="contact">
+    <div class="container contact-inner">
+      <h2>Kontakt</h2>
+      <p>Fragen zu SVD Studio, Lizenz-Anfragen oder Freelancer-Projekte:</p>
+      <a href="mailto:kontakt@matthias-wartenberg.de" class="btn btn-primary">
+        kontakt@matthias-wartenberg.de
+      </a>
+      <div class="contact-links">
+        <a href="https://github.com/MattWart/svdstudio" target="_blank">GitHub</a>
+        <a href="https://github.com/MattWart/svdstudio/releases/latest" target="_blank">Download</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ─────────────────────────────────────────────────── -->
+  <footer>
+    <div class="container">
+      <span>© 2026 Matthias Wartenberg</span>
+      <span>SVD Studio ist kein offizielles ARM-Produkt.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
