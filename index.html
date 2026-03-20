@@ -14,10 +14,11 @@
     <div class="container nav-inner">
       <span class="logo">SVD <span class="accent">Studio</span></span>
       <nav>
-        <a href="#features">Features</a>
-        <a href="#pricing">Preise</a>
-        <a href="#about">Über mich</a>
-        <a href="#contact">Kontakt</a>
+        <a href="#features" data-de="Features" data-en="Features">Features</a>
+        <a href="#pricing" data-de="Preise" data-en="Pricing">Preise</a>
+        <a href="#about" data-de="Über mich" data-en="About">Über mich</a>
+        <a href="#contact" data-de="Kontakt" data-en="Contact">Kontakt</a>
+        <button class="lang-toggle" id="langToggle" onclick="toggleLang()">EN</button>
       </nav>
     </div>
   </header>
@@ -25,20 +26,20 @@
   <!-- ── Hero ───────────────────────────────────────────────────── -->
   <section class="hero">
     <div class="container">
-      <div class="badge">Für ARM Cortex-M Entwickler</div>
-      <h1>SVD-Dateien endlich<br><span class="accent">sichtbar machen</span></h1>
-      <p class="hero-sub">
+      <div class="badge" data-de="Für ARM Cortex-M Entwickler" data-en="For ARM Cortex-M Developers">Für ARM Cortex-M Entwickler</div>
+      <h1 data-de="SVD-Dateien endlich<br><span class='accent'>sichtbar machen</span>" data-en="SVD Files finally<br><span class='accent'>made visible</span>">SVD-Dateien endlich<br><span class="accent">sichtbar machen</span></h1>
+      <p class="hero-sub" data-de="SVD Studio öffnet SVD-Dateien aller gängigen Mikrocontroller, visualisiert Register und Bitfelder grafisch und hilft dir, schneller zu verstehen was in deiner Hardware passiert." data-en="SVD Studio opens SVD files for all common microcontrollers, visualizes registers and bitfields graphically, and helps you understand what is happening in your hardware — faster.">
         SVD Studio öffnet SVD-Dateien aller gängigen Mikrocontroller,
         visualisiert Register und Bitfelder grafisch und hilft dir,
         schneller zu verstehen was in deiner Hardware passiert.
       </p>
       <div class="hero-buttons">
-        <a href="https://github.com/MattWart/svdstudio/releases/latest" class="btn btn-primary">
+        <a href="https://github.com/MattWart/svdstudio/releases/latest" class="btn btn-primary" data-de="Kostenlos herunterladen" data-en="Download Free">
           Kostenlos herunterladen
         </a>
-        <a href="#pricing" class="btn btn-outline">Pro Version ansehen</a>
+        <a href="#pricing" class="btn btn-outline" data-de="Pro Version ansehen" data-en="View Pro Version">Pro Version ansehen</a>
       </div>
-      <p class="hero-hint">Windows · macOS · Linux &nbsp;|&nbsp; Keine Installation nötig</p>
+      <p class="hero-hint" data-de="Windows · macOS · Linux &nbsp;|&nbsp; Einfach herunterladen und starten" data-en="Windows · macOS · Linux &nbsp;|&nbsp; Download and run">Windows · macOS · Linux &nbsp;|&nbsp; Einfach herunterladen und starten</p>
     </div>
   </section>
 
@@ -87,37 +88,37 @@
   <!-- ── Features ───────────────────────────────────────────────── -->
   <section class="features" id="features">
     <div class="container">
-      <h2>Was SVD Studio kann</h2>
+      <h2 data-de="Was SVD Studio kann" data-en="What SVD Studio does">Was SVD Studio kann</h2>
       <div class="feature-grid">
         <div class="feature-card">
           <div class="feature-icon">⬛</div>
-          <h3>SVD Browser</h3>
-          <p>Alle Peripherals, Register und Bitfelder in einem übersichtlichen Baum. Volltextsuche über das gesamte SVD-File.</p>
+          <h3 data-de="SVD Browser" data-en="SVD Browser">SVD Browser</h3>
+          <p data-de="Alle Peripherals, Register und Bitfelder in einem übersichtlichen Baum. Volltextsuche über das gesamte SVD-File." data-en="All peripherals, registers and bitfields in a clear tree view. Full-text search across the entire SVD file.">Alle Peripherals, Register und Bitfelder in einem übersichtlichen Baum. Volltextsuche über das gesamte SVD-File.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">▦</div>
-          <h3>Bitfield Visualizer</h3>
-          <p>32-Bit-Register grafisch dargestellt. Farbcodiert nach Zugriffstyp (RW, RO, WO). Kein Zählen von Bit-Positionen mehr.</p>
+          <h3 data-de="Bitfield Visualizer" data-en="Bitfield Visualizer">Bitfield Visualizer</h3>
+          <p data-de="32-Bit-Register grafisch dargestellt. Farbcodiert nach Zugriffstyp (RW, RO, WO). Kein Zählen von Bit-Positionen mehr." data-en="32-bit registers displayed graphically. Color-coded by access type (RW, RO, WO). No more counting bit positions.">32-Bit-Register grafisch dargestellt. Farbcodiert nach Zugriffstyp (RW, RO, WO). Kein Zählen von Bit-Positionen mehr.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">✓</div>
-          <h3>SVD Validator</h3>
-          <p>Prüft SVD-Dateien auf strukturelle Fehler und Inkonsistenzen. Ideal vor der Verwendung in Projekten.</p>
+          <h3 data-de="SVD Validator" data-en="SVD Validator">SVD Validator</h3>
+          <p data-de="Prüft SVD-Dateien auf strukturelle Fehler und Inkonsistenzen. Ideal vor der Verwendung in Projekten." data-en="Checks SVD files for structural errors and inconsistencies. Ideal before using them in projects.">Prüft SVD-Dateien auf strukturelle Fehler und Inkonsistenzen. Ideal vor der Verwendung in Projekten.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">⇄</div>
           <h3>SVD Diff <span class="pro-tag">Pro</span></h3>
-          <p>Vergleicht zwei SVD-Versionen und zeigt geänderte Register und Bitfelder übersichtlich an.</p>
+          <p data-de="Vergleicht zwei SVD-Versionen und zeigt geänderte Register und Bitfelder übersichtlich an." data-en="Compares two SVD versions and clearly shows changed registers and bitfields.">Vergleicht zwei SVD-Versionen und zeigt geänderte Register und Bitfelder übersichtlich an.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">{}</div>
           <h3>C-Header Export <span class="pro-tag">Pro</span></h3>
-          <p>Generiert CMSIS-konforme C-Header direkt aus dem SVD-File — für einzelne Register, Peripherals oder das gesamte Device.</p>
+          <p data-de="Generiert CMSIS-konforme C-Header direkt aus dem SVD-File — für einzelne Register, Peripherals oder das gesamte Device." data-en="Generates CMSIS-compliant C headers directly from the SVD file — for individual registers, peripherals or the entire device.">Generiert CMSIS-konforme C-Header direkt aus dem SVD-File — für einzelne Register, Peripherals oder das gesamte Device.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">📄</div>
           <h3>PDF + SVD Viewer <span class="pro-tag">Pro</span></h3>
-          <p>Reference Manual und SVD-Browser nebeneinander. Springe direkt vom Register zur Datenblatt-Seite.</p>
+          <p data-de="Reference Manual und SVD-Browser nebeneinander. Springe direkt vom Register zur Datenblatt-Seite." data-en="Reference manual and SVD browser side by side. Jump directly from a register to the datasheet page.">Reference Manual und SVD-Browser nebeneinander. Springe direkt vom Register zur Datenblatt-Seite.</p>
         </div>
       </div>
     </div>
@@ -126,8 +127,8 @@
   <!-- ── Pricing ────────────────────────────────────────────────── -->
   <section class="pricing" id="pricing">
     <div class="container">
-      <h2>Free &amp; Pro</h2>
-      <p class="section-sub">Die Free-Version ist dauerhaft kostenlos — keine Testphase, kein Ablaufdatum.</p>
+      <h2 data-de="Free &amp; Pro" data-en="Free &amp; Pro">Free &amp; Pro</h2>
+      <p class="section-sub" data-de="Die Free-Version ist dauerhaft kostenlos — keine Testphase, kein Ablaufdatum." data-en="The Free version is permanently free — no trial period, no expiry date.">Die Free-Version ist dauerhaft kostenlos — keine Testphase, kein Ablaufdatum.</p>
       <div class="pricing-grid">
 
         <div class="price-card">
@@ -136,7 +137,7 @@
             <div class="price">0 €</div>
           </div>
           <ul>
-            <li>✓ SVD Browser (alle Peripherals)</li>
+            <li>✓ SVD Browser</li>
             <li>✓ Bitfield Visualizer</li>
             <li>✓ SVD Validator</li>
             <li>✓ Windows · macOS · Linux</li>
@@ -145,27 +146,27 @@
             <li class="muted">— PDF + SVD Viewer</li>
             <li class="muted">— AI Register Assistant</li>
           </ul>
-          <a href="https://github.com/MattWart/svdstudio/releases/latest" class="btn btn-outline full">
+          <a href="https://github.com/MattWart/svdstudio/releases/latest" class="btn btn-outline full" data-de="Herunterladen" data-en="Download">
             Herunterladen
           </a>
         </div>
 
         <div class="price-card featured">
-          <div class="price-badge">Empfohlen</div>
+          <div class="price-badge" data-de="Empfohlen" data-en="Recommended">Empfohlen</div>
           <div class="price-header">
             <h3>Pro</h3>
-            <div class="price">29 € <span>einmalig</span></div>
+            <div class="price">29 € <span data-de="einmalig" data-en="one-time">einmalig</span></div>
           </div>
           <ul>
-            <li>✓ Alles aus Free</li>
+            <li data-de="✓ Alles aus Free" data-en="✓ Everything in Free">✓ Alles aus Free</li>
             <li>✓ SVD Diff</li>
             <li>✓ C-Header Export (CMSIS)</li>
             <li>✓ PDF + SVD Sync Viewer</li>
             <li>✓ AI Register Assistant</li>
-            <li>✓ Lizenz für 1 Gerät</li>
-            <li>✓ Alle zukünftigen Updates</li>
+            <li data-de="✓ Lizenz für 1 Gerät" data-en="✓ License for 1 device">✓ Lizenz für 1 Gerät</li>
+            <li data-de="✓ Alle zukünftigen Updates" data-en="✓ All future updates">✓ Alle zukünftigen Updates</li>
           </ul>
-          <a href="#contact" class="btn btn-primary full">
+          <a href="#contact" class="btn btn-primary full" data-de="Demnächst verfügbar" data-en="Coming soon">
             Demnächst verfügbar
           </a>
         </div>
@@ -178,22 +179,22 @@
   <section class="about" id="about">
     <div class="container about-inner">
       <div class="about-text">
-        <h2>Hinter dem Tool</h2>
-        <p>
+        <h2 data-de="Hinter dem Tool" data-en="Behind the Tool">Hinter dem Tool</h2>
+        <p data-de="Ich bin Matthias Wartenberg — Embedded-Entwickler mit Fokus auf ARM Cortex-M, Treiber-Entwicklung und Firmware-Architektur." data-en="I'm Matthias Wartenberg — embedded developer focused on ARM Cortex-M, driver development and firmware architecture.">
           Ich bin Matthias Wartenberg — Embedded-Entwickler mit Fokus auf
           ARM Cortex-M, Treiber-Entwicklung und Firmware-Architektur.
         </p>
-        <p>
+        <p data-de="SVD Studio entstand aus dem eigenen Bedarf: SVD-Dateien sind wertvoll, aber ohne gutes Werkzeug mühsam zu lesen. Dieses Tool löst genau das — direkt, ohne Overhead." data-en="SVD Studio grew out of a personal need: SVD files are valuable, but tedious to read without good tooling. This tool solves exactly that — direct, no overhead.">
           SVD Studio entstand aus dem eigenen Bedarf: SVD-Dateien sind
           wertvoll, aber ohne gutes Werkzeug mühsam zu lesen. Dieses Tool
           löst genau das — direkt, ohne Overhead.
         </p>
-        <p>
+        <p data-de="Neben SVD Studio biete ich Freelancer-Dienstleistungen im Embedded-Bereich an: Treiberentwicklung, BSP-Integration, Code-Reviews und Tool-Entwicklung für Embedded-Teams." data-en="Alongside SVD Studio I offer freelance services in the embedded space: driver development, BSP integration, code reviews and tooling for embedded teams.">
           Neben SVD Studio biete ich Freelancer-Dienstleistungen im
           Embedded-Bereich an: Treiberentwicklung, BSP-Integration,
           Code-Reviews und Tool-Entwicklung für Embedded-Teams.
         </p>
-        <a href="#contact" class="btn btn-outline">Kontakt aufnehmen</a>
+        <a href="#contact" class="btn btn-outline" data-de="Kontakt aufnehmen" data-en="Get in touch">Kontakt aufnehmen</a>
       </div>
       <div class="about-skills">
         <div class="skill-tag">ARM Cortex-M</div>
@@ -213,14 +214,14 @@
   <!-- ── Contact ────────────────────────────────────────────────── -->
   <section class="contact" id="contact">
     <div class="container contact-inner">
-      <h2>Kontakt</h2>
-      <p>Fragen zu SVD Studio, Lizenz-Anfragen oder Freelancer-Projekte:</p>
-      <a href="mailto:kontakt@matthias-wartenberg.de" class="btn btn-primary">
-        kontakt@matthias-wartenberg.de
+      <h2 data-de="Kontakt" data-en="Contact">Kontakt</h2>
+      <p data-de="Fragen zu SVD Studio, Lizenz-Anfragen oder Freelancer-Projekte:" data-en="Questions about SVD Studio, license inquiries or freelance projects:">Fragen zu SVD Studio, Lizenz-Anfragen oder Freelancer-Projekte:</p>
+      <a href="mailto:matthias.wartenberg@gmail.com" class="btn btn-primary">
+        matthias.wartenberg@gmail.com
       </a>
       <div class="contact-links">
         <a href="https://github.com/MattWart/svdstudio" target="_blank">GitHub</a>
-        <a href="https://github.com/MattWart/svdstudio/releases/latest" target="_blank">Download</a>
+        <a href="https://github.com/MattWart/svdstudio/releases/latest" target="_blank" data-de="Download" data-en="Download">Download</a>
       </div>
     </div>
   </section>
@@ -229,9 +230,25 @@
   <footer>
     <div class="container">
       <span>© 2026 Matthias Wartenberg</span>
-      <span>SVD Studio ist kein offizielles ARM-Produkt.</span>
+      <span data-de="SVD Studio ist kein offizielles ARM-Produkt." data-en="SVD Studio is not an official ARM product.">SVD Studio ist kein offizielles ARM-Produkt.</span>
     </div>
   </footer>
+
+  <!-- ── Language Switch ────────────────────────────────────────── -->
+  <script>
+    let currentLang = 'de';
+
+    function toggleLang() {
+      currentLang = currentLang === 'de' ? 'en' : 'de';
+      document.getElementById('langToggle').textContent = currentLang === 'de' ? 'EN' : 'DE';
+      document.documentElement.lang = currentLang;
+
+      document.querySelectorAll('[data-de][data-en]').forEach(el => {
+        const text = el.getAttribute('data-' + currentLang);
+        if (text) el.innerHTML = text;
+      });
+    }
+  </script>
 
 </body>
 </html>

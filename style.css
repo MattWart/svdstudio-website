@@ -73,6 +73,21 @@ h2 {
 .btn-outline:hover { border-color: var(--blue); }
 .btn.full { display: block; text-align: center; width: 100%; }
 
+/* ── Language Toggle ───────────────────────────────────────────── */
+.lang-toggle {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--light);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: border-color 0.15s, color 0.15s;
+}
+.lang-toggle:hover { border-color: var(--blue); color: var(--white); }
+
 /* ── Nav ───────────────────────────────────────────────────────── */
 .nav {
   position: sticky;
